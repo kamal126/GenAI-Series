@@ -1,0 +1,32 @@
+{
+  "name": "day1",
+  "version": "1.0.0",
+  "description": "Here's a basic example that takes a single text input:",
+  "keywords": [
+    "GoogleGenAI",
+    "gemini",
+    "LLM",
+    "Gemini",
+    "Api"
+  ],
+  "homepage": "https://github.com/kamal126/GenAI-Series#readme",
+  "bugs": {
+    "url": "https://github.com/kamal126/GenAI-Series/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kamal126/GenAI-Series.git"
+  },
+  "license": "ISC",
+  "author": "Kamal Chandra",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.28.0",
+    "dotenv": "^17.2.3",
+    "readline-sync": "^1.4.10"
+  }
+}
