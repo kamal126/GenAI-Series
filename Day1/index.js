@@ -1,7 +1,9 @@
-import * as dotenv from 'dotenv'
+import dotenv from 'dotenv'
+import { GoogleGenAI } from "@google/genai";
+
 dotenv.config();
 
-import { GoogleGenAI } from "@google/genai";
+// reponse in console
 
 const ai = new GoogleGenAI({});
 
